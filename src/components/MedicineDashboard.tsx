@@ -47,8 +47,11 @@ export default function MedicineDashboard({
   }, []);
 
   return (
-    <div className='medicine-dashboard medicine-shell pb-16'>
-      <a href='#dashboard-main' className='dashboard-skip-link'>
+    <div className='medicine-dashboard min-h-dvh pb-16'>
+      <a
+        href='#dashboard-main'
+        className='fixed start-4 top-4 z-[100] -translate-y-[calc(100%+1rem)] rounded-xl bg-foreground px-4 py-3 font-bold text-background shadow-2xl transition-transform duration-150 ease-out focus-visible:translate-y-0 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-emerald-500 motion-reduce:transform-none'
+      >
         {dictionary.common.skipToContent}
       </a>
       <DashboardHeader
@@ -88,7 +91,7 @@ export default function MedicineDashboard({
           selectedStatus={filters.selectedStatus}
           onSelectStatus={filters.selectStatus}
         />
-        <div className='dash-ledger'>
+        <div className='overflow-hidden rounded-[1.5rem] border border-border bg-card shadow-[0_28px_50px_-36px_rgba(16,42,38,0.5)]'>
           <MedicineFilters
             locale={locale}
             dictionary={dictionary}

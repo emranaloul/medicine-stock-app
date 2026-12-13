@@ -34,7 +34,7 @@ export default function InventorySummary({
       value: stats.total,
       icon: Layers,
       iconClasses: "bg-primary/10 text-primary",
-      classes: "dash-stat--total",
+      classes: "border-t-primary",
     },
     {
       status: "expired",
@@ -43,7 +43,7 @@ export default function InventorySummary({
       value: stats.expired,
       icon: AlertTriangle,
       iconClasses: "bg-rose-100 text-rose-800",
-      classes: "dash-stat--expired",
+      classes: "border-t-rose-600",
     },
     {
       status: "rx",
@@ -52,7 +52,7 @@ export default function InventorySummary({
       value: stats.rx,
       icon: FileText,
       iconClasses: "bg-amber-100 text-amber-900",
-      classes: "dash-stat--prescription",
+      classes: "border-t-amber-600",
     },
     {
       status: "out",
@@ -61,7 +61,7 @@ export default function InventorySummary({
       value: stats.outOfStock,
       icon: CheckCircle2,
       iconClasses: "bg-stone-200 text-stone-700",
-      classes: "dash-stat--out",
+      classes: "border-t-stone-500",
     },
   ];
 
@@ -96,7 +96,7 @@ export default function InventorySummary({
                   variant="outline"
                   onClick={() => onSelectStatus(status)}
                   aria-pressed={selected}
-                  className={`dash-stat ${classes} h-auto min-h-40 flex-col items-stretch justify-between rounded-2xl border-border p-5 text-start whitespace-normal text-foreground shadow-sm hover:bg-card`}
+                  className={`h-auto min-h-40 flex-col items-stretch justify-between rounded-2xl border-t-4 border-border p-5 text-start whitespace-normal text-foreground shadow-sm transition-[transform,box-shadow,border-color] duration-200 hover:-translate-y-0.5 hover:bg-card hover:shadow-[0_16px_30px_-22px_rgba(16,42,38,0.55)] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-primary/45 aria-pressed:bg-card aria-pressed:shadow-[0_0_0_2px_hsl(var(--primary))] motion-reduce:transform-none motion-reduce:transition-none ${classes}`}
                 >
                   <span className="flex w-full items-center justify-between gap-2">
                     <span className="text-sm font-semibold text-muted-foreground">

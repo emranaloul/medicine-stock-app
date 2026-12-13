@@ -87,11 +87,11 @@ export default function DashboardHeader({
   }
 
   return (
-    <header className="dash-header">
+    <header className="sticky top-0 z-30 bg-[#10252d] text-[#f7f1df] shadow-[0_18px_40px_-28px_rgba(8,24,27,0.8)]">
       <div className="mx-auto max-w-screen-2xl space-y-5 px-4 py-5 sm:px-6 sm:py-6 lg:px-8">
         <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
           <div className="flex items-center gap-3.5">
-            <div className="dash-mark">
+            <div className="grid h-[3.25rem] w-[3.25rem] place-items-center rounded-2xl bg-[linear-gradient(145deg,#bc9067,#8f4f3a)] text-[#fffaf2] shadow-[inset_0_1px_0_rgba(255,255,255,0.35)]">
               <Pill aria-hidden="true" className="h-6 w-6" />
             </div>
             <div>
@@ -186,7 +186,7 @@ export default function DashboardHeader({
               <p className="mb-2 text-xs font-semibold tracking-wide text-white/65">
                 {dictionary.dashboard.currentInventory}
               </p>
-              <div className="dash-scope flex w-fit max-w-full flex-wrap gap-1 rounded-xl p-1">
+              <div className="flex w-fit max-w-full flex-wrap gap-1 rounded-xl bg-[#0b1f24]/40 p-1">
                 <Button
                   type="button"
                   size="sm"
@@ -241,7 +241,7 @@ export default function DashboardHeader({
                     <Button
                       type="button"
                       disabled={scanning}
-                      className="dash-header-action w-full sm:w-auto"
+                      className="min-h-11 w-full bg-[#f6efe4] font-bold text-[#1c3338] hover:bg-white hover:text-[#1c3338] sm:w-auto"
                     >
                       <Plus aria-hidden="true" className="h-4 w-4" />
                       {dictionary.dashboard.addMedicine}

@@ -13,7 +13,9 @@ export default function AuthShell({
   children: React.ReactNode;
 }) {
   return (
-    <main className="auth-shell relative isolate flex min-h-dvh items-center overflow-hidden px-3 py-4 sm:px-6 sm:py-8">
+    <main
+      className="relative isolate flex min-h-dvh items-center overflow-hidden bg-[hsl(38_36%_94%)] px-3 py-4 [background-image:radial-gradient(42rem_18rem_at_100%_-4rem,hsl(24_52%_46%/12%),transparent_70%),radial-gradient(36rem_16rem_at_-8rem_-2rem,hsl(192_36%_24%/9%),transparent_68%)] sm:px-6 sm:py-8"
+    >
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -start-40 top-1/4 h-96 w-96 rounded-full bg-[#d6b38d]/30 blur-3xl"
@@ -27,7 +29,7 @@ export default function AuthShell({
         <section className="relative hidden flex-col justify-between overflow-hidden bg-[#121726] p-10 text-white lg:flex xl:p-14">
           <div
             aria-hidden="true"
-            className="auth-brand-glow pointer-events-none absolute inset-0"
+            className="pointer-events-none absolute inset-0 [background-image:radial-gradient(ellipse_at_15%_10%,hsl(28_48%_58%/22%),transparent_38%),radial-gradient(ellipse_at_90%_88%,hsl(192_24%_40%/28%),transparent_42%)]"
           />
           <div
             aria-hidden="true"
